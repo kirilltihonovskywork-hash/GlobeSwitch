@@ -5,6 +5,8 @@
 <p align="center"><b>Fixes the laggy 🌐 Globe / fn key on Mac — instant keyboard language switching.</b><br>
 Free and open source · macOS 14+ · Apple Silicon and Intel</p>
 
+<p align="center">🇺🇦 <b>Made in Ukraine. Glory to Ukraine! · Слава Україні!</b> · <a href="#-support-ukraine">Support Ukraine</a></p>
+
 <p align="center">
 <a href="#українська">Українська</a> · <a href="#русский">Русский</a> · <a href="#polski">Polski</a> · <a href="#deutsch">Deutsch</a> · <a href="#español">Español</a> · <a href="#français">Français</a> · <a href="#português">Português</a> · <a href="#italiano">Italiano</a> · <a href="#türkçe">Türkçe</a> · <a href="#ελληνικά">Ελληνικά</a> · <a href="#עברית">עברית</a> · <a href="#العربية">العربية</a> · <a href="#हिन्दी">हिन्दी</a> · <a href="#tiếng-việt">Tiếng Việt</a> · <a href="#ไทย">ไทย</a> · <a href="#中文">中文</a> · <a href="#日本語">日本語</a> · <a href="#한국어">한국어</a>
 </p>
@@ -116,6 +118,19 @@ Mac の 🌐（fn）キーで入力ソースを切り替えると、数秒遅れ
 
 ### 한국어
 Mac의 🌐(fn) 키로 입력 소스를 바꾸면 몇 초씩 지연되거나, 첫 번째 누름에 반응하지 않거나, 재시동할 때까지 작동하지 않습니다. macOS Big Sur부터 macOS 26까지 이어진 알려진 문제입니다. GlobeSwitch는 🌐 키를 떼는 순간 즉시 입력 소스를 전환합니다. 한 번 탭하면 두 주요 언어를 전환하고, 빠르게 두 번 탭하면 세 번째 언어를 선택합니다. 무료, 오픈 소스, 오프라인 작동. Pull request를 환영합니다!
+
+## 🇺🇦 Support Ukraine
+
+GlobeSwitch is made in Ukraine. Russia is waging a war of aggression against Ukraine: every day it kills civilians and destroys homes, hospitals and power plants. Russia is a terrorist state.
+
+If GlobeSwitch is useful to you, please support Ukraine:
+
+- **[UNITED24](https://u24.gov.ua)** — the official fundraising platform of Ukraine: defense, medical aid, rebuilding.
+- **[Sternenko Community Foundation](https://www.sternenkofund.org/en)** (Rusoriz) — FPV and interceptor drones for Ukrainian defenders.
+
+GlobeSwitch зроблено в Україні. Росія веде загарбницьку війну проти України, росія — держава-терорист. Якщо додаток вам корисний — підтримайте Україну через [UNITED24](https://u24.gov.ua) або [фонд «Спільнота Стерненка»](https://www.sternenkofund.org) («Русоріз»).
+
+**Слава Україні! Героям слава!**
 
 ## License
 
