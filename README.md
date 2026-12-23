@@ -11,6 +11,8 @@ Free and open source · macOS 14+ · Apple Silicon and Intel</p>
 <a href="#українська">Українська</a> · <a href="#русский">Русский</a> · <a href="#polski">Polski</a> · <a href="#deutsch">Deutsch</a> · <a href="#español">Español</a> · <a href="#français">Français</a> · <a href="#português">Português</a> · <a href="#italiano">Italiano</a> · <a href="#türkçe">Türkçe</a> · <a href="#ελληνικά">Ελληνικά</a> · <a href="#עברית">עברית</a> · <a href="#العربية">العربية</a> · <a href="#हिन्दी">हिन्दी</a> · <a href="#tiếng-việt">Tiếng Việt</a> · <a href="#ไทย">ไทย</a> · <a href="#中文">中文</a> · <a href="#日本語">日本語</a> · <a href="#한국어">한국어</a>
 </p>
 
+<p align="center"><img src="docs/demo.gif" width="520" alt="A tap on the Globe key toggles Ukrainian and English, a double-tap selects Polish"></p>
+
 ## The problem
 
 On MacBooks and Apple keyboards the 🌐 Globe (fn) key is supposed to change the input source, but very often it:
@@ -33,7 +35,20 @@ GlobeSwitch is a tiny menu bar app that switches the language **the moment you r
 - **Private.** Works offline, no analytics. It only checks whether 🌐 was pressed on its own; other keys are never read, saved or sent.
 - **Tiny.** Written in Swift, a few hundred lines of code.
 
+<p align="center">
+<img src="docs/welcome.png" width="400" alt="GlobeSwitch welcome guide">
+<img src="docs/settings.png" width="340" alt="GlobeSwitch settings: languages, switcher, open at login">
+</p>
+
 ## Install
+
+With [Homebrew](https://brew.sh):
+
+```sh
+brew install --cask kirilltihonovskywork-hash/tap/globeswitch
+```
+
+Then continue from step 2. Without Homebrew:
 
 1. Download `GlobeSwitch.zip` from [Releases](../../releases/latest), unzip it and move `GlobeSwitch.app` to **Applications**.
 2. Open it. The app is not notarized by Apple, so the first time macOS will block it: go to **System Settings → Privacy & Security** and click **Open Anyway**.
